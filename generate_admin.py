@@ -1,5 +1,7 @@
 import os
 
+import utils.transport
+import utils.session
 def generate_admin_rs():
     # Read original admin.rs
     with open('contracts/escrow/src/admin.rs', 'r') as f:
